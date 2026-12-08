@@ -1,0 +1,4 @@
+Scale,chisq.scaled,df.scaled,pvalue.scaled,cfi.scaled,tli.scaled,rmsea.scaled,rmsea.ci.lower.scaled,rmsea.ci.upper.scaled,srmr
+X (Eco-Anxiety),167.3431,32,0,0.9505,0.9303,0.1134,0.0968,0.1306,0.0749
+Z (Family Support),138.3861,32,0,0.9873,0.9821,0.1005,0.0837,0.118,0.0357
+Y (Eco-Coping),120.9012,32,0,0.9827,0.9756,0.0919,0.0748,0.1096,0.0455

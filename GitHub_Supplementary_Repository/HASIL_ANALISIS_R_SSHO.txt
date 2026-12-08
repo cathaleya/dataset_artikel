@@ -1,0 +1,314 @@
+=== HASIL ANALISIS R (N = 330) — SSHO PKK ===
+
+Cronbach Alpha -> X: 0.859 (aff=0.794, cog=0.657, risk=0.597) | Z: 0.925 | Y: 0.881
+
+=== MATRIKS KORELASI BIVARIAT ===
+       X_mean Z_mean Y_mean Y_cop Y_dom Y_civ
+X_mean  1.000  0.370  0.606 0.586 0.505 0.474
+Z_mean  0.370  1.000  0.604 0.538 0.552 0.458
+Y_mean  0.606  0.604  1.000 0.845 0.886 0.828
+Y_cop   0.586  0.538  0.845 1.000 0.671 0.539
+Y_dom   0.505  0.552  0.886 0.671 1.000 0.569
+Y_civ   0.474  0.458  0.828 0.539 0.569 1.000
+
+=== CFA 3-FAKTOR PER SKALA (WLSMV) ===
+
+--- Perbandingan 1-Faktor vs 3-Faktor (lavTestLRT) ---
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is a 
+   function of two standard (not robust) statistics.
+
+       Df AIC BIC  Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fit_X  32         104.63                                          
+fit_X1 35         132.33     30.665 0.15797       3      1e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is a 
+   function of two standard (not robust) statistics.
+
+       Df AIC BIC   Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fit_Z  32          66.294                                          
+fit_Z1 35         191.658     89.485 0.35157       3  < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Scaled and Shifted Chi-Squared Difference Test (method = “satorra.2000”)
+
+lavaan->lavTestLRT():  
+   lavaan NOTE: The “Chisq” column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is a 
+   function of two standard (not robust) statistics.
+
+       Df AIC BIC   Chisq Chisq diff   RMSEA Df diff Pr(>Chisq)    
+fit_Y  32          66.061                                          
+fit_Y1 35         187.721      109.3 0.34621       3  < 2.2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+--- CFA 1-Faktor 30 Butir (Harman CMV) ---
+chisq.scaled    df.scaled   cfi.scaled   tli.scaled rmsea.scaled         srmr 
+    2847.113      405.000        0.816        0.802        0.135        0.139 
+# A tibble: 3 × 10
+  Scale        chisq.scaled df.scaled pvalue.scaled cfi.scaled tli.scaled rmsea.scaled
+  <chr>               <dbl>     <dbl>         <dbl>      <dbl>      <dbl>        <dbl>
+1 X (Eco-Anxi…         167.        32             0      0.950      0.930       0.113 
+2 Z (Family S…         138.        32             0      0.987      0.982       0.100 
+3 Y (Eco-Copi…         121.        32             0      0.983      0.976       0.0919
+# ℹ 3 more variables: rmsea.ci.lower.scaled <dbl>, rmsea.ci.upper.scaled <dbl>,
+#   srmr <dbl>
+wrote 2.15GB in  0s, 2.15GB/s                                                                                    
+--- Top 5 Modification Indices per Scale (WLSMV) ---
+Top MI X:
+    lhs op rhs     mi    epc
+116  X3 ~~  X5 44.823  0.312
+78  Aff =~  X5 32.400  1.371
+129  X5 ~~  X7 19.087 -0.321
+133  X6 ~~  X7 16.043  0.251
+118  X3 ~~  X7 15.944 -0.299
+Top MI Z:
+     lhs op rhs     mi    epc
+80  Conv =~  Z4 38.396  1.015
+96   Mod =~  Z4 34.943 -0.823
+110   Z2 ~~  Z4 12.128  0.125
+117   Z3 ~~  Z4 11.084  0.107
+83  Conv =~  Z7  8.837 -0.467
+Top MI Y:
+    lhs op rhs    mi    epc
+127  Y5 ~~  Y6 9.351  0.126
+81  Cop =~  Y8 8.803 -0.478
+117  Y3 ~~  Y7 8.063  0.114
+141  Y9 ~~ Y10 7.835 -0.168
+130  Y5 ~~  Y9 7.014  0.115
+
+--- Loading Range, AVE, Omega, & HTMT ---
+X loadings: [0.542, 0.853]
+  Aff   Cog   Rsk 
+0.653 0.602 0.514 
+$Aff
+
+Composite `Aff` is composed of observed variables:
+	X1, X2, X3, X4
+True-score variance is represented by common factor(s):
+	Aff
+Total variance of composite `Aff` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.805
+
+$Cog
+
+Composite `Cog` is composed of observed variables:
+	X5, X6, X7
+True-score variance is represented by common factor(s):
+	Cog
+Total variance of composite `Cog` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.762
+
+$Rsk
+
+Composite `Rsk` is composed of observed variables:
+	X8, X9, X10
+True-score variance is represented by common factor(s):
+	Rsk
+Total variance of composite `Rsk` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.624
+
+      Aff   Cog   Rsk
+Aff 1.000            
+Cog 0.876 1.000      
+Rsk 0.867 0.993 1.000
+Z loadings: [0.830, 0.908]
+ Conv   Val   Mod 
+0.723 0.740 0.782 
+$Conv
+
+Composite `Conv` is composed of observed variables:
+	Z1, Z2, Z3
+True-score variance is represented by common factor(s):
+	Conv
+Total variance of composite `Conv` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.828
+
+$Val
+
+Composite `Val` is composed of observed variables:
+	Z4, Z5, Z6, Z7
+True-score variance is represented by common factor(s):
+	Val
+Total variance of composite `Val` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.862
+
+$Mod
+
+Composite `Mod` is composed of observed variables:
+	Z8, Z9, Z10
+True-score variance is represented by common factor(s):
+	Mod
+Total variance of composite `Mod` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.842
+
+      Conv   Val   Mod
+Conv 1.000            
+Val  0.902 1.000      
+Mod  0.705 0.873 1.000
+Y loadings: [0.618, 0.949]
+  Cop   Dom   Civ 
+0.748 0.652 0.620 
+$Cop
+
+Composite `Cop` is composed of observed variables:
+	Y1, Y2, Y3
+True-score variance is represented by common factor(s):
+	Cop
+Total variance of composite `Cop` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.797
+
+$Dom
+
+Composite `Dom` is composed of observed variables:
+	Y4, Y5, Y6, Y7
+True-score variance is represented by common factor(s):
+	Dom
+Total variance of composite `Dom` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.823
+
+$Civ
+
+Composite `Civ` is composed of observed variables:
+	Y8, Y9, Y10
+True-score variance is represented by common factor(s):
+	Civ
+Total variance of composite `Civ` determined from the unrestricted model.
+The proportion attributable to "true" scores is its model-based estimate of reliability ("omega"):
+
+[1] 0.742
+
+      Cop   Dom   Civ
+Cop 1.000            
+Dom 0.833 1.000      
+Civ 0.692 0.712 1.000
+
+=== UJI INVARIANSI PENGUKURAN (PKK vs NON-PKK, MLR karena sel kosong kategori 4) ===
+Invariansi X -> Configural CFI=0.886 (RMSEA=0.114) | Metric CFI=0.888 (RMSEA=0.107) | Scalar CFI=0.886 (RMSEA=0.103)
+Invariansi Z -> Configural CFI=0.977 (RMSEA=0.067) | Metric CFI=0.977 (RMSEA=0.064) | Scalar CFI=0.975 (RMSEA=0.062)
+Invariansi Y -> Configural CFI=0.970 (RMSEA=0.064) | Metric CFI=0.968 (RMSEA=0.064) | Scalar CFI=0.967 (RMSEA=0.061)
+
+=== UJI INVARIANSI PENGUKURAN WLSMV (GABUNG KATEGORI 3 & 4 PADA SKALA X/Z/Y) ===
+WLSMV Invariansi X (3-cat) -> Config CFI=0.954 (RMSEA=0.111) | Metric CFI=0.963 (RMSEA=0.094) | Scalar CFI=0.957 (RMSEA=0.102)
+WLSMV Invariansi Z (3-cat) -> Config CFI=0.982 (RMSEA=0.117) | Metric CFI=0.983 (RMSEA=0.110) | Scalar CFI=0.982 (RMSEA=0.111)
+WLSMV Invariansi Y (3-cat) -> Config CFI=0.983 (RMSEA=0.091) | Metric CFI=0.983 (RMSEA=0.087) | Scalar CFI=0.983 (RMSEA=0.086)
+
+=== TABEL KOMPARASI PKK vs NON-PKK (RQ1) ===
+# A tibble: 9 × 9
+  Variable PKK_M PKK_SD NonPKK_M NonPKK_SD Welch_t   p_t Cohens_d  MW_p
+  <chr>    <dbl>  <dbl>    <dbl>     <dbl>   <dbl> <dbl>    <dbl> <dbl>
+1 X_mean    1.60  0.449     1.60     0.407   0.064 0.949    0.007 0.850
+2 Z_mean    1.78  0.536     1.80     0.537  -0.27  0.787   -0.031 0.690
+3 Y_mean    1.71  0.436     1.76     0.456  -1.08  0.279   -0.125 0.258
+4 Z_conv    1.81  0.633     1.87     0.621  -0.828 0.409   -0.094 0.384
+5 Z_val     1.78  0.571     1.78     0.574   0.01  0.992    0.001 0.909
+6 Z_mod     1.75  0.615     1.75     0.568   0.046 0.964    0.005 0.916
+7 Y_cop     1.61  0.485     1.68     0.534  -1.28  0.202   -0.15  0.174
+8 Y_dom     1.62  0.463     1.66     0.501  -0.699 0.485   -0.082 0.343
+9 Y_civ     1.93  0.596     1.99     0.584  -0.862 0.389   -0.098 0.573
+wrote 2.15GB in  0s, 2.15GB/s                                                                                    
+=== EVALUASI JUMLAH KLASTER (K = 2..5) ===
+K = 2 | Silhouette = 0.373 | Ward-KMeans ARI = 0.668
+K = 3 | Silhouette = 0.304 | Ward-KMeans ARI = 0.317
+K = 4 | Silhouette = 0.295 | Ward-KMeans ARI = 0.612
+K = 5 | Silhouette = 0.297 | Ward-KMeans ARI = 0.765
+
+=== LATENT PROFILE ANALYSIS (LPA mclust, G = 2..5) ===
+fitting ...
+  |                                                                                    |                                                                            |   0%  |                                                                                    |===============                                                             |  20%  |                                                                                    |==============================                                              |  40%  |                                                                                    |==============================================                              |  60%  |                                                                                    |=============================================================               |  80%  |                                                                                    |============================================================================| 100%
+---------------------------------------------------- 
+Gaussian finite mixture model fitted by EM algorithm 
+---------------------------------------------------- 
+
+Mclust EEI (diagonal, equal volume and shape) model with 5 components: 
+
+ log-likelihood   n df       BIC       ICL
+      -2285.696 330 40 -4803.355 -4866.327
+
+Clustering table:
+  1   2   3   4   5 
+ 27  66 162  50  25 
+
+=== SENSITIVITAS KLASTER 4 DIMENSI vs 6 DIMENSI ===
+ARI (6-dim vs 4-dim, K=3) = 0.331
+    Dim4
+Dim6   1   2   3
+   1  48   0  76
+   2  53 105   2
+   3   0  46   0
+
+=== PROFIL KLASTER 6 DIMENSI (K = 3) ===
+# A tibble: 3 × 16
+  Cluster6     n Z_conv_M Z_conv_SD Z_val_M Z_val_SD Z_mod_M Z_mod_SD Y_cop_M Y_cop_SD
+  <fct>    <int>    <dbl>     <dbl>   <dbl>    <dbl>   <dbl>    <dbl>   <dbl>    <dbl>
+1 1          124     1.35     0.43     1.26    0.37     1.22    0.314    1.18    0.283
+2 2          160     1.94     0.439    1.96    0.296    1.92    0.374    1.85    0.354
+3 3           46     2.75     0.381    2.55    0.493    2.59    0.512    2.12    0.478
+# ℹ 6 more variables: Y_dom_M <dbl>, Y_dom_SD <dbl>, Y_civ_M <dbl>, Y_civ_SD <dbl>,
+#   X_mean_M <dbl>, X_mean_SD <dbl>
+wrote 2.15GB in  0s, 2.15GB/s                                                                                    
+=== ANOVA, WELCH ANOVA & KRUSKAL-WALLIS ANTAR-KLASTER ===
+Z_conv: F(2,327)=191.28 (eta2=0.539) | Welch F=216.16 (p=2.53e-42) | KW H=172.63 (p=3.26e-38)
+Z_val : F(2,327)=257.56 (eta2=0.612) | Welch F=205.67 (p=6.23e-38) | KW H=201.53 (p=1.73e-44)
+Z_mod : F(2,327)=250.89 (eta2=0.605) | Welch F=228.86 (p=1.17e-40) | KW H=205.63 (p=2.23e-45)
+Y_cop : F(2,327)=176.94 (eta2=0.520) | Welch F=190.98 (p=4.11e-37) | KW H=175.12 (p=9.40e-39)
+Y_dom : F(2,327)=165.71 (eta2=0.503) | Welch F=175.25 (p=4.54e-37) | KW H=166.12 (p=8.48e-37)
+Y_civ : F(2,327)= 93.59 (eta2=0.364) | Welch F= 91.99 (p=1.55e-25) | KW H=120.73 (p=6.08e-27)
+X_mean: F(2,327)= 45.22 (eta2=0.217) | Welch F= 47.84 (p=8.00e-16) | KW H= 72.07 (p=2.24e-16)
+
+=== VALIDASI EKSTERNAL KLASTER ===
+         
+            1   2   3
+  Non-PKK  43  58  20
+  PKK      81 102  26
+
+	Pearson's Chi-squared test
+
+data:  tab_group
+X-squared = 1.1423, df = 2, p-value = 0.5649
+
+                    
+                       1   2   3
+  Other Universities  16  14  10
+  Main_Public_Univ   108 146  36
+
+	Pearson's Chi-squared test
+
+data:  tab_campus
+X-squared = 5.7731, df = 2, p-value = 0.05577
+
+
+	Kruskal-Wallis rank sum test
+
+data:  Age by Cluster6
+Kruskal-Wallis chi-squared = 2.2462, df = 2, p-value = 0.3253
+
+wrote 2.15GB in  0s, 2.15GB/s                                                                                    
