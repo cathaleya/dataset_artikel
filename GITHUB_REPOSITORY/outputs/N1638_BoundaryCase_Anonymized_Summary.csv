@@ -1,0 +1,23 @@
+Metric,Value,Notes
+N,1638,Total respondents (anonymized secondary boundary case; raw rows not deposited)
+P,56,Total ordinal items (5-point scale)
+K,8,Dimensions (7 items per dimension)
+Longstring_Median,4,Row-level careless-responding screen (normal bounds)
+Longstring_Max,12,Zero straight-liners (>15)
+Neg_Item_Scale_r_Range,0.340 to 0.416,Positive correlation even on negatively worded items
+Within_Dim_Count_SD_Range,0.48 to 0.99,Observed between-item category-count SD (respondents)
+Row_Bootstrap_2.5th_Pct_Range,8.67 to 11.27,2000-resample row bootstrap 2.5th percentile (prior analysis)
+Row_Bootstrap_Median_Range,14.22 to 14.58,2000-resample row bootstrap median (prior analysis)
+Implied_FDR_min_RowBootstrap,0.03 to 0.07,Implied ratio under earlier row bootstrap (multinomial null pending raw matrix)
+Pooled_Category_Pct_Cat1,5.03%,MRPI deviation <= 0.06 from whole numbers
+Pooled_Category_Pct_Cat2,19.99%,MRPI deviation <= 0.06 from whole numbers
+Pooled_Category_Pct_Cat3,29.94%,MRPI deviation <= 0.06 from whole numbers
+Pooled_Category_Pct_Cat4,29.99%,MRPI deviation <= 0.06 from whole numbers
+Pooled_Category_Pct_Cat5,15.06%,MRPI deviation <= 0.06 from whole numbers
+Mean_r_within,0.227,Mean within-dimension item correlation
+Mean_r_between,0.000,Mean between-dimension item correlation
+Max_abs_between_r,<= 0.066,Maximum absolute cross-dimension correlation (SOI_Flag triggered)
+EGA_NMI,1.000,Exact 8-dimension recovery by unscreened EGA
+EGA_ARI,1.000,Exact 8-dimension recovery by unscreened EGA
+bootEGA_Exact_Replication,99.5%,Across 1000 bootstrap draws (item stability 0.995 to 1.000)
+UVA_Max_wTO,0.187,Zero redundant pairs flagged by Unique Variable Analysis

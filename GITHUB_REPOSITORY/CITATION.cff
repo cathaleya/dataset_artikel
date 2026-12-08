@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "screen_ordinal_ega: A Diagnostic Tool for Detecting Synthetic Block-Independent Ordinal Matrices in Network Psychometrics"
+type: software
+license: MIT
+repository-code: "https://github.com/cathaleya/dataset_artikel"
+authors:
+  - family-names: Riyadi
+    orcid: "https://orcid.org/0000-0002-5363-5064"
+    affiliation: "Educational Research and Evaluation Study Program, Postgraduate Program, State University of Jakarta, Indonesia"
+  - family-names: Irianty
+    given-names: Ruslina
+    orcid: "https://orcid.org/0009-0005-6784-7729"
+    affiliation: "Educational Research and Evaluation Study Program, Postgraduate Program, State University of Jakarta, Indonesia"
+keywords:
+  - exploratory graph analysis
+  - data screening
+  - synthetic ordinal data
+  - network psychometrics
+  - Monte Carlo simulation
